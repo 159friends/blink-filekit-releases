@@ -2,7 +2,13 @@
 
 Mac, Windows, Linux에서 이미지와 영상을 변환하고 파일을 정리하는 앱입니다.
 
-[**최신 설치 파일 받기**](https://github.com/159friends/blink-filekit-releases/releases/latest) · [**0.0.92 변경 사항과 속도 비교표**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)
+[**최신 설치 파일 받기**](https://github.com/159friends/blink-filekit-releases/releases/latest) · [**0.0.93 변경 사항**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.93) · [**4K 속도 비교표**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)
+
+## 0.0.93부터 업데이트 내용을 먼저 확인하세요
+
+0.0.93을 설치하면 다음 새 버전 알림부터 **자세히 보기 ↗**를 눌러 그 버전의 GitHub 설명을 열 수 있습니다. 다운로드를 마쳤거나 설치를 미뤘다면 **환경 설정 → 앱 업데이트**에서 다시 읽을 수 있습니다. 설명을 여는 것만으로 설치가 시작되지 않습니다.
+
+**0.0.92 사용자**는 이번 알림에서 요약과 주소를 글자로 볼 수 있습니다. **업데이트 다운로드**를 누르거나 **환경 설정 → 업데이트 확인**을 선택하세요.
 
 ## 0.0.92에서 달라진 4K AI 업스케일
 
@@ -21,7 +27,7 @@ Mac, Windows, Linux에서 이미지와 영상을 변환하고 파일을 정리�
 
 ## 설치 방법
 
-**0.0.90·0.0.91 사용자**는 새 버전 알림 또는 **환경 설정 → 업데이트 확인**에서 [0.0.92](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)를 받을 수 있습니다. 직접 설치할 때는 아래 표에서 컴퓨터에 맞는 파일 하나만 받으세요.
+**0.0.90·0.0.91 사용자**는 이번 DEB 전용 Linux 배포 정보를 읽지 못해 다른 운영체제에서도 자동 알림을 받지 못합니다. [0.0.93 설치 파일](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.93)에서 컴퓨터에 맞는 파일 하나만 받아 바로 설치하세요. [이전 0.0.92 설치 파일](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)도 남겨 두었습니다.
 
 | 컴퓨터 | 파일 이름 끝부분 |
 | --- | --- |
@@ -29,10 +35,9 @@ Mac, Windows, Linux에서 이미지와 영상을 변환하고 파일을 정리�
 | Windows 64비트 일반 설치 | `win-x64-setup.exe` |
 | Windows 64비트 무설치 | `win-x64-portable.exe` |
 | Linux Mint 22.3 64비트 PC | `linux-amd64.deb` |
-| 기존 Linux AppImage 사용자(0.0.92 한정) | `linux-x86_64.AppImage` |
 
 설치 후 관리자에게 개인적으로 받은 인증 코드를 입력하세요. 허용된 기기 수 안에서 사용할 수 있습니다. 관리자 키는 사용자 인증 코드와 별개입니다.
 
-Mac 앱과 DMG는 Developer ID 서명과 Apple 공증을 마쳤습니다. DMG에서 앱을 응용 프로그램 폴더로 옮겨 설치하세요. Windows 실행 파일은 코드 서명하지 않아 Windows 확인 화면이 나올 수 있습니다. Linux Mint에서는 DEB를 설치하고 앱 메뉴에서 실행하세요.
+Mac 앱과 DMG는 Developer ID 서명과 Apple 공증을 마쳤습니다. DMG에서 앱을 응용 프로그램 폴더로 옮겨 설치하세요. Windows 실행 파일은 코드 서명하지 않아 Windows 확인 화면이 나올 수 있습니다. Linux Mint에서는 DEB를 설치하고 앱 메뉴에서 실행하세요. 기존 AppImage 바로가기는 이전 버전을 엽니다.
 
 원본 파일은 보존하며 변환·정제 결과는 사본으로 만듭니다. 유튜브 다운로드 도구는 앱과 별도로 업데이트되지만 서비스 변경이나 접속 제한으로 일시적으로 동작하지 않을 수 있습니다.
