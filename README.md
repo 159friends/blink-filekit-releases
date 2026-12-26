@@ -4,7 +4,7 @@ Mac, Windows, Linux용 Blink File Kit 설치 파일과 업데이트를 제공합
 
 [최신 설치 파일 받기](https://github.com/159friends/blink-filekit-releases/releases/latest)
 
-**0.0.90·0.0.91 사용자도 [0.0.92](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)는 한 번 직접 설치해 주세요.** 기존 앱을 종료한 뒤 아래 표에서 컴퓨터에 맞는 파일 하나만 받으시면 됩니다.
+**0.0.90·0.0.91 사용자**는 새 버전 알림 또는 **환경 설정 → 업데이트 확인**에서 [0.0.92](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)를 받을 수 있습니다. 직접 설치할 때는 아래 표에서 컴퓨터에 맞는 파일 하나만 받으세요.
 
 | 컴퓨터 | 파일 이름 끝부분 |
 | --- | --- |
@@ -12,6 +12,7 @@ Mac, Windows, Linux용 Blink File Kit 설치 파일과 업데이트를 제공합
 | Windows 64비트 일반 설치 | `win-x64-setup.exe` |
 | Windows 64비트 무설치 | `win-x64-portable.exe` |
 | Linux Mint 22.3 64비트 PC | `linux-amd64.deb` |
+| 기존 Linux AppImage 사용자(0.0.92 한정) | `linux-x86_64.AppImage` |
 
 설치 후 관리자에게 개인적으로 받은 인증 코드를 입력하세요. 허용된 기기 수 안에서 사용할 수 있습니다. 관리자 키는 사용자 인증 코드와 별개입니다.
 
