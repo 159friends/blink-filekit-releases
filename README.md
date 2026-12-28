@@ -2,7 +2,13 @@
 
 Mac, Windows, Linux에서 이미지와 영상을 변환하고 파일을 정리하는 앱입니다.
 
-[**최신 설치 파일 받기**](https://github.com/159friends/blink-filekit-releases/releases/latest) · [**0.0.93 변경 사항**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.93) · [**4K 속도 비교표**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)
+[**최신 설치 파일 받기**](https://github.com/159friends/blink-filekit-releases/releases/latest) · [**0.0.94 변경 사항**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.94) · [**4K 속도 비교표**](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)
+
+## 0.0.94에서 빨라진 영상 변환
+
+Mac mini M4 Pro에서 1080p 50fps 실사 영상을 조건별로 한 번씩 변환했습니다. 1분 H.264 저장은 **26.8초에서 13.2초**, 6초 고속 AI 4K 변환은 **32.7초에서 18.2초**로 줄었습니다. 이 장면에서 Mac 출력 용량은 약 두 배로 늘었습니다. 기기와 영상에 따라 결과가 달라집니다.
+
+[측정 조건과 운영체제별 설치 방법 보기](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.94)
 
 ## 0.0.93부터 업데이트 내용을 먼저 확인하세요
 
@@ -27,7 +33,7 @@ Mac, Windows, Linux에서 이미지와 영상을 변환하고 파일을 정리�
 
 ## 설치 방법
 
-**0.0.90·0.0.91 사용자**는 이번 DEB 전용 Linux 배포 정보를 읽지 못해 다른 운영체제에서도 자동 알림을 받지 못합니다. [0.0.93 설치 파일](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.93)에서 컴퓨터에 맞는 파일 하나만 받아 바로 설치하세요. [이전 0.0.92 설치 파일](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.92)도 남겨 두었습니다.
+**0.0.90·0.0.91 사용자**는 이번 DEB 전용 Linux 배포 정보를 읽지 못해 다른 운영체제에서도 자동 알림을 받지 못합니다. [0.0.94 설치 파일](https://github.com/159friends/blink-filekit-releases/releases/tag/v0.0.94)에서 컴퓨터에 맞는 파일 하나만 받아 바로 설치하세요.
 
 | 컴퓨터 | 파일 이름 끝부분 |
 | --- | --- |
